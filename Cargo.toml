@@ -54,7 +54,7 @@ serde_json = "1.0"
 reqwest = { version = "0.12", features = ["json"], optional = true }
 
 # Config file location
-dirs = "5.0"
+dirs = "6.0"
 
 # Config file parsing
 toml = "0.8"
